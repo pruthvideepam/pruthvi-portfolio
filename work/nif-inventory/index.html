@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NIF Inventory, by Pruthvi Deepam L A</title>
+    <meta
+      name="description"
+      content="An inventory system for the National Innovation Foundation, built with React, Node.js and MongoDB during my internship."
+    />
+    <link rel="canonical" href="https://www.pruthvideepam.in/work/nif-inventory/" />
+    <meta name="theme-color" content="#0f6b4a" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://www.pruthvideepam.in/work/nif-inventory/" />
+    <meta property="og:title" content="NIF Inventory, by Pruthvi Deepam L A" />
+    <meta
+      property="og:description"
+      content="An inventory system for the National Innovation Foundation, built with React, Node.js and MongoDB during my internship."
+    />
+    <meta property="og:image" content="https://www.pruthvideepam.in/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/src/host-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <script type="module" src="/src/page.js"></script>
+  </head>
+  <body style="--g: #0f6b4a; --ink: #ffffff">
+    <header class="hero">
+      <nav aria-label="Main">
+        <a href="/">Pruthvi Deepam L A</a>
+        <div><a href="/#about">About</a><a href="/#fin">Contact</a></div>
+      </nav>
+      <img src="/still/shelf.webp" alt="" />
+      <h1>NIF Inventory</h1>
+    </header>
+    <main class="sheet">
+      <div class="top">
+        <p class="lead">
+          An inventory system for the National Innovation Foundation, built while I was an intern there. It
+          replaced working from Excel.
+        </p>
+        <div class="facts">
+          <p>Software engineering intern, 2025</p>
+          <p>React, Node.js, MongoDB</p>
+          <p>The code and data belong to NIF, so there is no public link.</p>
+        </div>
+      </div>
+      <section class="demo">
+        <h2>Finding something, the short way</h2>
+        <p>A small example with made-up items, not NIF’s data.</p>
+        <label class="q"
+          >Search by name or shelf<input id="find" type="search" autocomplete="off" value="pump"
+        /></label>
+        <p id="count" aria-live="polite" style="margin-top: 12px"></p>
+        <ul class="rack">
+          <li><b>Solar lamp</b><span>Shelf A1</span></li>
+          <li><b>Hand pump</b><span>Shelf A2</span></li>
+          <li><b>Seed drill</b><span>Shelf A3</span></li>
+          <li><b>Solar dryer</b><span>Shelf A4</span></li>
+          <li><b>Cycle hoe</b><span>Shelf B1</span></li>
+          <li><b>Foot pump</b><span>Shelf B2</span></li>
+          <li><b>Clay cooler</b><span>Shelf B3</span></li>
+          <li><b>Loom part</b><span>Shelf B4</span></li>
+          <li><b>Tree climber</b><span>Shelf C1</span></li>
+          <li><b>Solar cooker</b><span>Shelf C2</span></li>
+          <li><b>Pump nozzle</b><span>Shelf C3</span></li>
+          <li><b>Rice husker</b><span>Shelf C4</span></li>
+        </ul>
+      </section>
+      <section class="part">
+        <h2>The problem</h2>
+        <div>
+          <p>
+            Items were tracked in Excel. That works until several people need the same list at once. Then
+            there are several copies, and nobody is sure which one is right.
+          </p>
+        </div>
+      </section>
+      <section class="part">
+        <h2>What I built</h2>
+        <div>
+          <p>One system that everyone works from, instead of files passed around.</p>
+          <ul>
+            <li>Records of each item that can be searched and updated in one place.</li>
+            <li>Logins, with access depending on the person’s role.</li>
+            <li>Dashboards for stock levels and approvals.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="part">
+        <h2>What stays private</h2>
+        <div>
+          <p>
+            This was built for a government-supported organisation, so I don’t show screenshots or source code
+            here. I’m happy to talk through the design in an interview.
+          </p>
+        </div>
+      </section>
+    </main>
+    <a class="next" href="/work/shortest-path/" style="--n: #d5321d; --ni: #ffffff"
+      ><span>Next project</span><b>Shortest Path</b></a
+    >
+  </body>
+</html>

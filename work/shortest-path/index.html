@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shortest Path, by Pruthvi Deepam L A</title>
+    <meta
+      name="description"
+      content="How I built Shortest Path, a route finder for India using React, Leaflet, Express and ISRO’s Bhuvan maps."
+    />
+    <link rel="canonical" href="https://www.pruthvideepam.in/work/shortest-path/" />
+    <meta name="theme-color" content="#d5321d" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://www.pruthvideepam.in/work/shortest-path/" />
+    <meta property="og:title" content="Shortest Path, by Pruthvi Deepam L A" />
+    <meta
+      property="og:description"
+      content="How I built Shortest Path, a route finder for India using React, Leaflet, Express and ISRO’s Bhuvan maps."
+    />
+    <meta property="og:image" content="https://www.pruthvideepam.in/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/src/host-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <script type="module" src="/src/page.js"></script>
+  </head>
+  <body style="--g: #d5321d; --ink: #ffffff">
+    <header class="hero">
+      <nav aria-label="Main">
+        <a href="/">Pruthvi Deepam L A</a>
+        <div><a href="/#about">About</a><a href="/#fin">Contact</a></div>
+      </nav>
+      <img src="/still/route.webp" alt="" />
+      <h1>Shortest Path</h1>
+    </header>
+    <main class="sheet">
+      <div class="top">
+        <p class="lead">
+          Type two places in India and see the road between them, using routes from Bhuvan, ISRO’s own mapping
+          service.
+        </p>
+        <div class="facts">
+          <p>
+            <a class="go" href="https://github.com/pruthvideepam/shortest-path-frontend">Read the code</a>
+          </p>
+          <p>Personal project</p>
+          <p>React, Leaflet, Node.js, Express</p>
+        </div>
+      </div>
+      <section class="demo">
+        <h2>The route a search takes</h2>
+        <ol class="stops">
+          <li><b>You type two cities</b>Or start from where you are now.</li>
+          <li><b>OpenStreetMap finds them</b>Each name becomes a latitude and longitude.</li>
+          <li><b>My server asks Bhuvan</b>It adds the access key, so the browser never sees it.</li>
+          <li><b>Leaflet draws the road</b>The pieces are joined into one line on the map.</li>
+        </ol>
+      </section>
+      <section class="part">
+        <h2>The problem</h2>
+        <div>
+          <p>
+            Google Maps is the usual choice for this. India has its own mapping service, Bhuvan, run by ISRO,
+            and I wanted to see what it takes to build on it.
+          </p>
+        </div>
+      </section>
+      <section class="part">
+        <h2>What I built</h2>
+        <div>
+          <ul>
+            <li>A full-screen map with search, markers for both ends and a dark mode.</li>
+            <li>A small Express server that sits between the browser and Bhuvan.</li>
+            <li>Code that turns Bhuvan’s reply, which comes back in many separate pieces, into one line.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="part">
+        <h2>The hard part</h2>
+        <div>
+          <p>
+            Bhuvan’s access key expires every 24 hours. That is fine while you’re building, but a public demo
+            stops working the next day. So the online version shows the interface and says openly that routes
+            need a fresh key.
+          </p>
+        </div>
+      </section>
+      <section class="part">
+        <h2>What I would change</h2>
+        <div>
+          <p>I would run my own routing server on OpenStreetMap data, so the demo never expires.</p>
+          <p>
+            The game on my home page is a different thing: there I wrote the shortest-path search myself. It
+            runs Dijkstra’s algorithm over 24 cities, using straight-line distances.
+          </p>
+        </div>
+      </section>
+    </main>
+    <a class="next" href="/work/tempnotepad/" style="--n: #f0b01c; --ni: #141210"
+      ><span>Next project</span><b>TempNotepad</b></a
+    >
+  </body>
+</html>

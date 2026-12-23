@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TempNotepad, by Pruthvi Deepam L A</title>
+    <meta
+      name="description"
+      content="How I built TempNotepad, a shared notepad that needs no account: Next.js, TypeScript and PostgreSQL."
+    />
+    <link rel="canonical" href="https://www.pruthvideepam.in/work/tempnotepad/" />
+    <meta name="theme-color" content="#f0b01c" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://www.pruthvideepam.in/work/tempnotepad/" />
+    <meta property="og:title" content="TempNotepad, by Pruthvi Deepam L A" />
+    <meta
+      property="og:description"
+      content="How I built TempNotepad, a shared notepad that needs no account: Next.js, TypeScript and PostgreSQL."
+    />
+    <meta property="og:image" content="https://www.pruthvideepam.in/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/src/host-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <script type="module" src="/src/page.js"></script>
+  </head>
+  <body style="--g: #f0b01c; --ink: #141210">
+    <header class="hero">
+      <nav aria-label="Main">
+        <a href="/">Pruthvi Deepam L A</a>
+        <div><a href="/#about">About</a><a href="/#fin">Contact</a></div>
+      </nav>
+      <img src="/still/notes.webp" alt="" />
+      <h1>TempNotepad</h1>
+    </header>
+    <main class="sheet">
+      <div class="top">
+        <p class="lead">
+          A shared notepad that lives at a web address. Open any link, type, and anyone with that link can
+          read it.
+        </p>
+        <div class="facts">
+          <p><a class="go" href="https://tempnotepad.com/">Open TempNotepad</a></p>
+          <p>My own product. I designed, built and run it.</p>
+          <p>Next.js, TypeScript, PostgreSQL, Prisma, Vercel</p>
+          <p>2026, live</p>
+        </div>
+      </div>
+      <section class="demo">
+        <h2>What happens to a note nobody opens</h2>
+        <div class="life">
+          <div class="paper" aria-hidden="true"><span id="words">Wi-Fi password is on the fridge</span></div>
+          <div>
+            <output id="state" for="day">Day 0. The note is live.</output>
+            <input
+              id="day"
+              type="range"
+              min="0"
+              max="60"
+              value="0"
+              aria-label="Days since anyone opened the note"
+            />
+            <div class="scale"><span>Day 0</span><span>Day 60</span></div>
+          </div>
+        </div>
+      </section>
+      <section class="part">
+        <h2>The problem</h2>
+        <div>
+          <p>
+            Moving a few lines of text to another device, or to the person next to you, usually means signing
+            in somewhere or sending yourself a message that stays forever. I wanted one step: open a link and
+            type.
+          </p>
+        </div>
+      </section>
+      <section class="part">
+        <h2>What I built</h2>
+        <div>
+          <p>
+            Every address is a note. Go to <code>tempnotepad.com/team-lunch</code> and you have an empty page.
+            Type, and it saves by itself.
+          </p>
+          <ul>
+            <li>A save API that checks size, speed and daily limits before it writes anything.</li>
+            <li>
+              A clean-up job every night that hides notes nobody has opened for 30 days, and deletes them 30
+              days later.
+            </li>
+            <li>
+              A log of every create, save and delete, so abuse can be looked into. It keeps a copy of the text
+              for up to 90 days.
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="part">
+        <h2>The hard part</h2>
+        <div>
+          <p>
+            With no accounts, there is nobody to block. Someone could fill the database with junk in an
+            afternoon.
+          </p>
+          <p>
+            So the limits sit on the network address: 5 new notes a day, 30 saves a minute, 50 KB a note. The
+            cost is that an office sharing one connection also shares those limits. I accepted that, because
+            editing notes that already exist is never blocked by the daily limit.
+          </p>
+        </div>
+      </section>
+      <section class="part">
+        <h2>What I would change</h2>
+        <div>
+          <p>
+            The per-minute limits live in the server’s memory, so they reset when the server restarts. They
+            belong in the database. And if two people type at the same time, the last save wins, so live
+            editing together is the next big step.
+          </p>
+        </div>
+      </section>
+    </main>
+    <a class="next" href="/work/smart-queue/" style="--n: #1d3bdb; --ni: #ffffff"
+      ><span>Next project</span><b>Smart Queue</b></a
+    >
+  </body>
+</html>

@@ -1,40 +1,213 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- UTF-8 Support -->
-    <meta charset="UTF-8" />
-    <!-- IE Compatibility -->
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <!-- Viewport -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Theme Color -->
-    <meta name="theme-color" content="#050816" />
-    <!-- Description -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pruthvi Deepam L A, full-stack developer in Bengaluru</title>
     <meta
       name="description"
-      content="Modern 3D Portfolio using React, Three.js and Typescript"
+      content="Full-stack developer in Bengaluru. I design the screen, write the API and look after the database. Founder of TempNotepad."
     />
-    <!-- Keywords -->
+    <link rel="canonical" href="https://www.pruthvideepam.in/" />
+    <meta name="theme-color" content="#d5321d" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.pruthvideepam.in/" />
+    <meta property="og:title" content="Pruthvi Deepam L A, full-stack developer in Bengaluru" />
     <meta
-      name="keywords"
-      content="reactjs, react, porfolio-app, three-js, modern-ui/ux, js, javascript, html, css, tailwindcss"
+      property="og:description"
+      content="Full-stack developer in Bengaluru. I design the screen, write the API and look after the database. Founder of TempNotepad."
     />
-    <!-- Author -->
-    <meta name="author" content="Pruthvi Deepam L A" />
-    <link rel="author" href="https://github.com/pruthvideepam" />
-
-    <!-- Icon -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-
-    <!-- Color Schema -->
-    <meta name="color-scheme" content="dark" />
-
-    <!-- Title -->
-    <title>Pruthvi Deepam L A | Portfolio</title>
+    <meta property="og:image" content="https://www.pruthvideepam.in/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/src/host-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Pruthvi Deepam L A",
+        "url": "https://www.pruthvideepam.in/",
+        "email": "mailto:contact@pruthvideepam.in",
+        "jobTitle": "Full-stack developer",
+        "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" },
+        "alumniOf": "Atria Institute of Technology",
+        "sameAs": [
+          "https://github.com/pruthvideepam",
+          "https://www.linkedin.com/in/pruthvideepam",
+          "https://x.com/DeepamPruthvi",
+          "https://www.youtube.com/@pruthvideepam"
+        ]
+      }
+    </script>
+    <noscript
+      ><style>
+        #show {
+          height: auto !important;
+        }
+        #pin {
+          position: static !important;
+          height: auto !important;
+        }
+        .pn {
+          position: relative !important;
+          visibility: visible !important;
+          min-height: 60vh;
+        }
+        #gl,
+        #idx,
+        .do button,
+        .wr {
+          display: none !important;
+        }
+      </style></noscript
+    >
   </head>
-  <body>
-    <noscript></noscript>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body class="flat">
+    <script>
+      document.body.classList.remove('flat');
+    </script>
+    <main id="show">
+      <div id="pin">
+        <canvas id="gl" aria-hidden="true"></canvas>
+        <nav aria-label="Main">
+          <a href="#show" data-go="0">Pruthvi Deepam L A</a>
+          <div>
+            <!-- Résumé: put resume.pdf in /public, then uncomment both résumé links --><!-- <a href="/resume.pdf">Résumé</a> --><a
+              href="#about"
+              >About</a
+            ><a href="#fin">Contact</a>
+          </div>
+        </nav>
+        <section class="pn" data-s="route" data-t="#ffffff" style="--b: #b52411">
+          <div>
+            <h1>I find the short way from idea to live product</h1>
+            <p class="d2">
+              Shortest Path. React, Leaflet, Node.js, Express.
+              <a href="/work/shortest-path/">How it’s built</a>
+            </p>
+          </div>
+          <div class="do">
+            <p id="rt" aria-live="polite">Bengaluru to Hyderabad.</p>
+            <button type="button" class="ln" id="next">Try another route</button
+            ><button type="button" id="race">Race the algorithm</button>
+          </div>
+        </section>
+        <section class="pn" data-s="notes" data-t="#141210" style="--b: #fff">
+          <h2>TempNotepad</h2>
+          <p class="d">
+            Open a link, type, share it. No account, and notes nobody opens expire after 30 days.<small
+              >My own product. Next.js, TypeScript, PostgreSQL. <a href="https://tempnotepad.com/">Open it</a>
+              <a href="/work/tempnotepad/">How it’s built</a></small
+            >
+          </p>
+          <div class="do wr">
+            <p id="noteout" aria-live="polite"></p>
+            <label for="note">Your note</label
+            ><input
+              id="note"
+              maxlength="120"
+              autocomplete="off"
+              placeholder="Try your company's name"
+            /><button type="button" id="tear">Tear it off</button>
+          </div>
+        </section>
+        <section class="pn" data-s="queue" data-t="#ffffff" style="--b: #1c3ad6">
+          <h2>Smart Queue</h2>
+          <p class="d">
+            An API that calls whoever needs it most, not whoever came first.<small
+              >TypeScript, Express, PostgreSQL. <a href="/work/smart-queue/">How it’s built</a></small
+            >
+          </p>
+          <div class="do">
+            <a href="https://github.com/pruthvideepam/smart-queue-backend">Read the code</a
+            ><button type="button" id="call">Call the next person</button>
+          </div>
+        </section>
+        <section class="pn" data-s="shelf" data-t="#ffffff" style="--b: #0d6044">
+          <h2>NIF Inventory</h2>
+          <p class="d">
+            Finding any item at the National Innovation Foundation, which had been working from Excel.<small
+              >React, Node.js, MongoDB. <a href="/work/nif-inventory/">How it’s built</a></small
+            >
+          </p>
+          <div class="do"><button type="button" id="find">Find an item</button></div>
+        </section>
+        <div id="idx" role="navigation" aria-label="Projects">
+          <a href="#show" data-go="0" aria-label="Shortest Path"><span>Shortest Path</span><i></i></a
+          ><a href="#show" data-go="1" aria-label="TempNotepad"><span>TempNotepad</span><i></i></a
+          ><a href="#show" data-go="2" aria-label="Smart Queue"><span>Smart Queue</span><i></i></a
+          ><a href="#show" data-go="3" aria-label="NIF Inventory"><span>NIF Inventory</span><i></i></a>
+        </div>
+        <div id="tip"></div>
+        <div class="chip" id="ca">Start</div>
+        <div class="chip" id="cb">Finish</div>
+      </div>
+    </main>
+
+    <section id="about">
+      <div class="hi">
+        <div>
+          <h2>
+            I'm Pruthvi, a full-stack developer in Bengaluru. I design the screen, write the API and look
+            after the database, then keep the thing running.
+          </h2>
+          <p class="open">
+            Open to full-stack, backend and frontend roles, and to freelance work. In Bengaluru or remote,
+            starting now. <a href="mailto:contact@pruthvideepam.in">Email me</a>
+          </p>
+        </div>
+        <figure class="me">
+          <img
+            src="/src/pruthvi.webp"
+            width="840"
+            height="1010"
+            loading="lazy"
+            alt="Pruthvi, smiling, in glasses, a tan blazer and a red patterned tie"
+          />
+        </figure>
+      </div>
+      <dl>
+        <div style="--h: #f0b01c; --i: #141210">
+          <dt>Founder</dt>
+          <dd>TempNotepad</dd>
+          <dd>2026 to now</dd>
+        </div>
+        <div style="--h: #117a55; --i: #fff">
+          <dt>Software engineering intern</dt>
+          <dd>National Innovation Foundation</dd>
+          <dd>2025</dd>
+        </div>
+        <div style="--h: #1d3bdb; --i: #fff">
+          <dt>Robotics intern</dt>
+          <dd>ARTPARK, IISc</dd>
+          <dd>Summer 2024</dd>
+        </div>
+        <div style="--h: #c82a15; --i: #fff">
+          <dt>BE, Information Science</dt>
+          <dd>Atria Institute of Technology</dd>
+          <dd>2022 to 2026</dd>
+        </div>
+      </dl>
+    </section>
+    <footer id="fin" data-s="end">
+      <h2>Where to next?</h2>
+      <div id="fintip"></div>
+      <div class="end" id="contact">
+        <a class="mail" href="mailto:contact@pruthvideepam.in">contact@pruthvideepam.in</a>
+        <div class="side">
+          <p>Available now for full-time roles and freelance work, in Bengaluru or remote.</p>
+          <div>
+            <a href="https://github.com/pruthvideepam">GitHub</a
+            ><a href="https://www.linkedin.com/in/pruthvideepam">LinkedIn</a
+            ><a href="https://x.com/DeepamPruthvi">X</a>
+
+            <!-- <a href="/resume.pdf">Résumé</a> -->
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
